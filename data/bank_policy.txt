@@ -1,0 +1,21 @@
+# Nexus Bank Customer Policy
+
+## 1. Account Security
+Customers are responsible for maintaining the confidentiality of their PINs and passwords. Multi-factor authentication (MFA) is mandatory for all online transactions above $500.
+
+## 2. Transaction Fees
+- Monthly maintenance fee: $5 (waived if balance > $1000)
+- Out-of-network ATM fee: $2.50
+- International transfer fee: 1.5% of the transaction amount.
+
+## 3. Loan Eligibility
+To be eligible for a personal loan, customers must have:
+- A minimum credit score of 650.
+- At least 6 months of active account history.
+- Proof of steady income for the last 3 months.
+
+## 4. Fraud Reporting
+Any suspicious activity must be reported within 48 hours to our 24/7 hotline at 1-800-NEXUS-SAFE.
+
+## 5. Privacy Policy
+We do not share your financial data with third-party advertisers. Data is only shared with credit bureaus and regulatory authorities as required by law.
